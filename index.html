@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit Roulette Wheel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <p class="tag">January 4, 2025</p>
+      <h1>Habit Roulette Wheel</h1>
+      <p>Paste one habit per line, spin, and let the wheel pick your next action.</p>
+
+      <label>
+        Habit List
+        <textarea id="habits" rows="10">Drink water
+Stretch 5 mins
+Read 10 pages
+Inbox zero sprint
+15 min walk
+Desk cleanup</textarea>
+      </label>
+
+      <div class="buttons">
+        <button id="spin">Spin</button>
+        <button id="shuffle">Shuffle</button>
+      </div>
+
+      <p id="result">Result: -</p>
+    </section>
+
+    <section class="wheel-area">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="560" height="560" aria-label="habit wheel"></canvas>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
